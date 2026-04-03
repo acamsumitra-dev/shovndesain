@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shovn Desain</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+section {
+  padding: 60px 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+h1 {
+  font-size: 34px;
+}
+
+.line {
+  width: 60px;
+  height: 3px;
+  background: black;
+  margin: 10px auto;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.card {
+  border: 2px solid black;
+  padding: 15px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 15px;
+  background: black;
+  color: white;
+  text-decoration: none;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>SHOVN DESAIN</h1>
+  <div class="line"></div>
+
+  <p><b>Design That Makes Your Brand Stand Out</b></p>
+  <p>Desain yang bikin brand kamu beda</p>
+
+  <p><b>For Streetwear Brands Only</b></p>
+  <p>Khusus brand streetwear</p>
+
+  <p>Helping small streetwear brands grow faster</p>
+  <p>Membantu brand berkembang lebih cepat</p>
+
+  <a class="btn" href="https://wa.me/628811497275?text=Hi%20I%20want%20to%20ask%20about%20design">
+    Start Project
+  </a>
+</section>
+
+<!-- SERVICES -->
+<section>
+  <h2>Services / Layanan</h2>
+  <div class="line"></div>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Ready Design</h3>
+      <p>Fast design for fast brands</p>
+      <p>Desain siap pakai, cepat</p>
+    </div>
+
+    <div class="card">
+      <h3>Custom Design</h3>
+      <p>Built based on your brand</p>
+      <p>Desain sesuai identitas brand</p>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section>
+  <h2>Pricing / Harga</h2>
+  <div class="line"></div>
+
+  <div class="grid">
+
+    <!-- BASIC -->
+    <div class="card">
+      <h3>Custom Basic</h3>
+      <p><b>Start 30K</b></p>
+      <p>1 design / 1 desain</p>
+      <p>1x revision / 1x revisi</p>
+      <p>No mockup</p>
+
+      <a class="btn" href="https://wa.me/628811497275?text=Hi%20I%20want%20Custom%20Basic">
+        Order
+      </a>
+    </div>
+
+    <!-- PREMIUM -->
+    <div class="card">
+      <h3>Custom Premium 🔥</h3>
+      <p><b>Start 80K</b></p>
+      <p>1 design / 1 desain</p>
+      <p>3x revision / 3x revisi</p>
+      <p>Free mockup</p>
+      <p>Free sticker / hangtag</p>
+
+      <a class="btn" href="https://wa.me/628811497275?text=Hi%20I%20want%20Custom%20Premium">
+        Order
+      </a>
+    </div>
+
+    <!-- UNLIMITED -->
+    <div class="card">
+      <h3>Custom Unlimited 🚀</h3>
+      <p><b>Start 150K+</b></p>
+      <p>Bebas desain (1 konsep)</p>
+      <p>Unlimited revision</p>
+      <p>Free mockup</p>
+      <p>Free sticker / hangtag</p>
+
+      <a class="btn" href="https://wa.me/628811497275?text=Hi%20I%20want%20Custom%20Unlimited">
+        Order
+      </a>
+    </div>
+
+    <!-- READY -->
+    <div class="card">
+      <h3>Ready Design</h3>
+      <p><b>Start 50K</b></p>
+      <p>Ready to use / siap pakai</p>
+      <p>Fast process / proses cepat</p>
+      <p><b>Free mockup</b></p>
+
+      <a class="btn" href="https://wa.me/628811497275?text=Hi%20I%20want%20Ready%20Design">
+        Order
+      </a>
+
+      <a class="btn" href="https://whatsapp.com/channel/0029VbCEast65yDBWK4wXH1n">
+        View Ready Design Channel
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- RESULT -->
+<section>
+  <h2>What You Get / Hasil</h2>
+
+  <p>✔ Unique design / Desain beda dari kompetitor</p>
+  <p>✔ Ready for production / Siap produksi</p>
+  <p>✔ Better brand image / Brand lebih profesional</p>
+</section>
+
+<!-- TRUST -->
+<section>
+  <h2>Why Choose Us</h2>
+
+  <p>✔ Focus on streetwear</p>
+  <p>✔ Fast response</p>
+  <p>✔ Serious service</p>
+</section>
+
+<!-- ORDER -->
+<section>
+  <h2>How to Order / Cara Order</h2>
+
+  <p>1. Choose design / Pilih desain</p>
+  <p>2. Chat via WhatsApp</p>
+  <p>3. Discuss concept / Diskusi konsep</p>
+  <p>4. DP 50%</p>
+  <p>5. Done</p>
+</section>
+
+<!-- CTA -->
+<section class="hero">
+  <h2>Let’s Work</h2>
+
+  <a class="btn" href="https://wa.me/628811497275?text=Hi%20I%20want%20to%20start%20a%20project">
+    Chat Now
+  </a>
+
+  <br><br>
+
+  <a href="https://www.instagram.com/shovn.desain">
+    Instagram Portfolio
+  </a>
+
+  <p style="font-size:12px; margin-top:15px;">
+    Payment will be discussed after consultation  
+    Pembayaran dibahas setelah konsultasi
+  </p>
+</section>
+
+</body>
+</html>
